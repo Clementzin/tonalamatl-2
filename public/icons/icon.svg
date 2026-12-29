@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#F6F1E5" />
+  <rect x="10" y="10" width="108" height="108" rx="20" stroke="#9E2A2B" stroke-width="2" stroke-opacity="0.35" />
+  <!-- Anillo chalchihuite minimalista -->
+  <circle cx="64" cy="64" r="38" stroke="#1F1B18" stroke-width="3" />
+  <circle cx="64" cy="64" r="28" fill="#1F6F5B" fill-opacity="0.12" stroke="#1F6F5B" stroke-width="2.5" />
+  <circle cx="64" cy="64" r="14" stroke="#9E2A2B" stroke-width="3" />
+  <circle cx="64" cy="64" r="5" fill="#9C7A2B" />
+  <!-- 4 marcas de rumbo -->
+  <line x1="64" y1="16" x2="64" y2="26" stroke="#1F1B18" stroke-width="3" stroke-linecap="round" />
+  <line x1="64" y1="102" x2="64" y2="112" stroke="#1F1B18" stroke-width="3" stroke-linecap="round" />
+  <line x1="16" y1="64" x2="26" y2="64" stroke="#1F1B18" stroke-width="3" stroke-linecap="round" />
+  <line x1="102" y1="64" x2="112" y2="64" stroke="#1F1B18" stroke-width="3" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,13 @@
+# Dependencies & build
+node_modules
+dist
+
+# Vercel & local metadata
+.vercel
+.DS_Store
+*.log
+.env*
+
+# Fuentes privadas del usuario (se conserva el checklist)
+fuentes/*
+!fuentes/CHECKLIST_FUENTES.md

@@ -1,0 +1,85 @@
+:root {
+  /* Superficies y tintas — Códice editorial luminoso */
+  --surface-amate: #F6F1E5;
+  --surface-amate-deep: #EDE5D3;
+  --surface-card: #FBF8F1;
+  --surface-overlay: rgba(31, 27, 24, 0.56);
+
+  --ink-primary: #1F1B18;
+  --ink-secondary: #5C5349;
+  --ink-muted: #766B5F;
+  --border-hairline: rgba(31, 27, 24, 0.13);
+  --border-strong: rgba(31, 27, 24, 0.24);
+
+  /* Pigmentos minerales de los 4 Rumbos */
+  --rumbo-este: #9E2A2B;
+  --rumbo-este-soft: rgba(158, 42, 43, 0.085);
+  --rumbo-norte: #2B2D30;
+  --rumbo-norte-accent: #3A6B6C;
+  --rumbo-norte-soft: rgba(43, 45, 48, 0.08);
+  --rumbo-oeste: #3D405B;
+  --rumbo-oeste-accent: #9C7A2B;
+  --rumbo-oeste-soft: rgba(61, 64, 91, 0.085);
+  --rumbo-sur: #1F6F5B;
+  --rumbo-sur-soft: rgba(31, 111, 91, 0.085);
+
+  /* Rumbo activo dinámico */
+  --rumbo-current: var(--rumbo-este);
+  --rumbo-soft: var(--rumbo-este-soft);
+  --rumbo-border: rgba(158, 42, 43, 0.28);
+
+  /* Acentos para avisos rituales */
+  --alert-cihuateteo: #4A2545;
+  --alert-cihuateteo-soft: rgba(74, 37, 69, 0.085);
+  --alert-ahuiateteo: #9A5E0A;
+  --alert-ahuiateteo-soft: rgba(184, 115, 20, 0.11);
+  --alert-ritual: #8C6A1E;
+  --alert-ritual-soft: rgba(156, 122, 43, 0.11);
+
+  /* Augurios tradicionales */
+  --augurio-fasto: #1F6F5B;
+  --augurio-nefasto: #8F2D2E;
+  --augurio-indiferente: #6B5B47;
+
+  /* Tipografías */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Newsreader', Georgia, serif;
+  --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Espaciado, radios y sombras */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --shadow-card: 0 8px 26px rgba(31, 27, 24, 0.055);
+  --shadow-modal: 0 24px 60px rgba(31, 27, 24, 0.22);
+
+  /* Dimensiones de layout */
+  --max-width: 960px;
+  --topbar-height: 68px;
+  --bottombar-height: 68px;
+}
+
+:root[data-rumbo='este'] {
+  --rumbo-current: var(--rumbo-este);
+  --rumbo-soft: var(--rumbo-este-soft);
+  --rumbo-border: rgba(158, 42, 43, 0.3);
+}
+
+:root[data-rumbo='norte'] {
+  --rumbo-current: var(--rumbo-norte-accent);
+  --rumbo-soft: var(--rumbo-norte-soft);
+  --rumbo-border: rgba(43, 45, 48, 0.28);
+}
+
+:root[data-rumbo='oeste'] {
+  --rumbo-current: var(--rumbo-oeste);
+  --rumbo-soft: var(--rumbo-oeste-soft);
+  --rumbo-border: rgba(61, 64, 91, 0.28);
+}
+
+:root[data-rumbo='sur'] {
+  --rumbo-current: var(--rumbo-sur);
+  --rumbo-soft: var(--rumbo-sur-soft);
+  --rumbo-border: rgba(31, 111, 91, 0.3);
+}
